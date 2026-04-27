@@ -1,0 +1,1 @@
+# Zero dependências — stdlib Python 3.8+
